@@ -32,3 +32,9 @@ Paper-trading perps dengan harga live Pyth (dibaca dari akun on-chain Solana) + 
 
 ## Status
 - 2 Des 23:23 WIB: eligibility LOLOS. Build dimulai.
+
+## Status 2 Des 2026 malam
+- Eligibility: LOLOS (gratis, solo boleh, tanpa larangan negara/AI; payout USDC escrow → wallet).
+- Produk PerpDojo SELESAI dibangun 2 Des: program Rust native (7/7 tes LiteSVM lolos), frontend live di https://zdantea.github.io/perpdojo/, repo https://github.com/zdantea/perpdojo, video demo 47 dtk + video teknikal 45 dtk di release v1.0.
+- Teks submission siap: files/submission-texts.md.
+- MENUNGGU 2 langkah browser: (1) faucet devnet SOL ke deployer 8vvi2NpYguY7BtmCX7Mum1YBgZGwmgbdyi79qvyw24E5 via faucet.solana.com (RPC faucet tertutup dari VM), lalu jalankan hidden_files/deploy-and-seed.sh; (2) register + submit di hackathons.solana.com (Google yanuarenjang005@gmail.com / wallet), payout wallet HMWrhVS3fq35AEzojGT65RLAZrKzbBdNWdN5yA21bCWv. Deadline 8 Des 16:00 ET (9 Des 04:00 WIB).
