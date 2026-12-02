@@ -1,0 +1,16 @@
+[package]
+name = "perpdojo"
+version = "0.1.0"
+edition = "2021"
+description = "PerpDojo: on-chain verifiable paper-trading ledger for perpetuals practice"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "perpdojo"
+
+[dependencies]
+solana-program = "2.3"
+
+[profile.release]
+overflow-checks = true

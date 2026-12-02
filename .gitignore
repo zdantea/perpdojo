@@ -1,0 +1,7 @@
+hidden_files/
+program/keys/
+program/target/
+app/node_modules/
+app/dist/
+*.keypair.json
+*-keypair.json
